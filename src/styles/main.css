@@ -114,10 +114,12 @@ html, body {
   padding: 10px 0;
 }
 .action.back {
-  color: #d68086;
+  color: white;
+  background-color: #d68086;
   border: 1px solid #d68086;
 }
 .action.equal {
-  color: #9ed8a6;
+  color: white;
+  background-color: #9ed8a6;
   border: 1px solid #9ed8a6;
 }
